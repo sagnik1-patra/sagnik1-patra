@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="310" viewBox="0 0 864 310" role="img" aria-labelledby="title desc">
+  <title id="title">Neon Relay</title>
+  <desc id="desc">Arcade preview showing the real maze, signal shards, amber batteries, and drones.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101a33"/><stop offset="1" stop-color="#090f20"/>
+    </linearGradient>
+    <linearGradient id="accent"><stop stop-color="#91ffe1"/><stop offset="1" stop-color="#ac9bff"/></linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#7794ee" opacity=".13"/>
+    </pattern>
+  </defs>
+  <style>
+    #runner { transform: translate(25.5px,195.5px); }
+    @media (prefers-reduced-motion: no-preference) {
+      #runner { animation: run 4s ease-in-out both; }
+      @keyframes run {
+        0%, 18% { transform: translate(25.5px,195.5px); }
+        85%, 100% { transform: translate(246.5px,195.5px); }
+      }
+    }
+  </style>
+  <rect x="1" y="1" width="862" height="308" rx="22" fill="url(#background)" stroke="#34476e" stroke-width="2"/>
+  <rect x="15" y="15" width="834" height="280" rx="16" fill="url(#grid)"/>
+  <path d="M35 34h92" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="36" y="84" font-size="18" font-weight="700" letter-spacing="4" fill="#91ffe1">PROFILE ARCADE</text>
+    <text x="32" y="161" font-size="73" font-weight="850" letter-spacing="-5" fill="#f1f6ff">Neon Relay</text>
+    <text x="36" y="201" font-size="21" fill="#bdcce4">Collect shards. Dodge sentry drones.</text>
+    <rect x="35" y="228" width="167" height="46" rx="10" fill="#91ffe1"/>
+    <path d="M53 242l14 9-14 9z" fill="#101a33"/>
+    <text x="78" y="258" font-size="20" font-weight="750" fill="#101a33">Play game</text>
+  </g>
+  <rect x="495" y="25" width="337" height="260" rx="16" fill="#090f20" stroke="#34476e"/>
+  <g transform="translate(519 45)">
+    <path fill="#2b4374" d="M1 1h15v15h-15zM18 1h15v15h-15zM35 1h15v15h-15zM52 1h15v15h-15zM69 1h15v15h-15zM86 1h15v15h-15zM103 1h15v15h-15zM120 1h15v15h-15zM137 1h15v15h-15zM154 1h15v15h-15zM171 1h15v15h-15zM188 1h15v15h-15zM205 1h15v15h-15zM222 1h15v15h-15zM239 1h15v15h-15zM256 1h15v15h-15zM273 1h15v15h-15zM1 18h15v15h-15zM137 18h15v15h-15zM273 18h15v15h-15zM1 35h15v15h-15zM35 35h15v15h-15zM52 35h15v15h-15zM69 35h15v15h-15zM103 35h15v15h-15zM137 35h15v15h-15zM171 35h15v15h-15zM205 35h15v15h-15zM222 35h15v15h-15zM239 35h15v15h-15zM273 35h15v15h-15zM1 52h15v15h-15zM103 52h15v15h-15zM171 52h15v15h-15zM273 52h15v15h-15zM1 69h15v15h-15zM18 69h15v15h-15zM35 69h15v15h-15zM69 69h15v15h-15zM103 69h15v15h-15zM120 69h15v15h-15zM137 69h15v15h-15zM171 69h15v15h-15zM188 69h15v15h-15zM205 69h15v15h-15zM239 69h15v15h-15zM273 69h15v15h-15zM1 86h15v15h-15zM69 86h15v15h-15zM171 86h15v15h-15zM273 86h15v15h-15zM1 103h15v15h-15zM35 103h15v15h-15zM69 103h15v15h-15zM86 103h15v15h-15zM103 103h15v15h-15zM137 103h15v15h-15zM171 103h15v15h-15zM205 103h15v15h-15zM222 103h15v15h-15zM239 103h15v15h-15zM273 103h15v15h-15zM1 120h15v15h-15zM35 120h15v15h-15zM137 120h15v15h-15zM273 120h15v15h-15zM1 137h15v15h-15zM35 137h15v15h-15zM52 137h15v15h-15zM69 137h15v15h-15zM103 137h15v15h-15zM137 137h15v15h-15zM154 137h15v15h-15zM171 137h15v15h-15zM205 137h15v15h-15zM239 137h15v15h-15zM273 137h15v15h-15zM1 154h15v15h-15zM103 154h15v15h-15zM205 154h15v15h-15zM239 154h15v15h-15zM273 154h15v15h-15zM1 171h15v15h-15zM35 171h15v15h-15zM52 171h15v15h-15zM69 171h15v15h-15zM103 171h15v15h-15zM120 171h15v15h-15zM137 171h15v15h-15zM171 171h15v15h-15zM188 171h15v15h-15zM205 171h15v15h-15zM239 171h15v15h-15zM273 171h15v15h-15zM1 188h15v15h-15zM273 188h15v15h-15zM1 205h15v15h-15zM18 205h15v15h-15zM35 205h15v15h-15zM52 205h15v15h-15zM69 205h15v15h-15zM86 205h15v15h-15zM103 205h15v15h-15zM120 205h15v15h-15zM137 205h15v15h-15zM154 205h15v15h-15zM171 205h15v15h-15zM188 205h15v15h-15zM205 205h15v15h-15zM222 205h15v15h-15zM239 205h15v15h-15zM256 205h15v15h-15zM273 205h15v15h-15z"/>
+    <path stroke="#7a93c2" stroke-width="3.4" stroke-linecap="round" d="M42.5 25.5h.1M59.5 25.5h.1M76.5 25.5h.1M93.5 25.5h.1M110.5 25.5h.1M127.5 25.5h.1M161.5 25.5h.1M178.5 25.5h.1M195.5 25.5h.1M212.5 25.5h.1M229.5 25.5h.1M246.5 25.5h.1M25.5 42.5h.1M93.5 42.5h.1M127.5 42.5h.1M161.5 42.5h.1M195.5 42.5h.1M263.5 42.5h.1M25.5 59.5h.1M42.5 59.5h.1M59.5 59.5h.1M76.5 59.5h.1M93.5 59.5h.1M127.5 59.5h.1M144.5 59.5h.1M161.5 59.5h.1M195.5 59.5h.1M212.5 59.5h.1M229.5 59.5h.1M246.5 59.5h.1M263.5 59.5h.1M59.5 76.5h.1M93.5 76.5h.1M161.5 76.5h.1M229.5 76.5h.1M263.5 76.5h.1M25.5 93.5h.1M42.5 93.5h.1M59.5 93.5h.1M93.5 93.5h.1M110.5 93.5h.1M127.5 93.5h.1M144.5 93.5h.1M161.5 93.5h.1M195.5 93.5h.1M212.5 93.5h.1M229.5 93.5h.1M246.5 93.5h.1M263.5 93.5h.1M25.5 110.5h.1M59.5 110.5h.1M127.5 110.5h.1M161.5 110.5h.1M195.5 110.5h.1M263.5 110.5h.1M25.5 127.5h.1M59.5 127.5h.1M76.5 127.5h.1M93.5 127.5h.1M110.5 127.5h.1M127.5 127.5h.1M161.5 127.5h.1M178.5 127.5h.1M195.5 127.5h.1M212.5 127.5h.1M229.5 127.5h.1M246.5 127.5h.1M263.5 127.5h.1M25.5 144.5h.1M93.5 144.5h.1M127.5 144.5h.1M195.5 144.5h.1M229.5 144.5h.1M263.5 144.5h.1M25.5 161.5h.1M42.5 161.5h.1M59.5 161.5h.1M76.5 161.5h.1M93.5 161.5h.1M127.5 161.5h.1M144.5 161.5h.1M161.5 161.5h.1M178.5 161.5h.1M195.5 161.5h.1M229.5 161.5h.1M263.5 161.5h.1M25.5 178.5h.1M93.5 178.5h.1M161.5 178.5h.1M229.5 178.5h.1M263.5 178.5h.1M42.5 195.5h.1M59.5 195.5h.1M76.5 195.5h.1M93.5 195.5h.1M110.5 195.5h.1M127.5 195.5h.1M144.5 195.5h.1M161.5 195.5h.1M178.5 195.5h.1M195.5 195.5h.1M212.5 195.5h.1M229.5 195.5h.1M246.5 195.5h.1"/>
+    <path fill="#ffc677" d="M25.5 20l5.5 5.5-5.5 5.5-5.5-5.5zM263.5 20l5.5 5.5-5.5 5.5-5.5-5.5zM25.5 190l5.5 5.5-5.5 5.5-5.5-5.5zM263.5 190l5.5 5.5-5.5 5.5-5.5-5.5z"/>
+    <g transform="translate(263.5 25.5)">
+      <rect x="-6" y="-6" width="12" height="12" rx="2" fill="#ff7ba9"/>
+      <path d="M-3 -1v3m6 -3v3" stroke="#090f20" stroke-width="2"/>
+    </g>
+    <g transform="translate(161.5 161.5)">
+      <rect x="-6" y="-6" width="12" height="12" rx="2" fill="#ac9bff"/>
+      <path d="M-3 -1v3m6 -3v3" stroke="#090f20" stroke-width="2"/>
+    </g>
+    <g id="runner">
+      <path d="M0-9l9 9-9 9-9-9z" fill="#91ffe1" opacity=".25"/>
+      <path d="M0-7l7 7-7 7-7-7z" fill="#91ffe1"/>
+      <path d="M0-2l2 2-2 2-2-2z" fill="#101a33"/>
+    </g>
+  </g>
+</svg>
